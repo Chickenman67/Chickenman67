@@ -67,54 +67,54 @@
 <table>
 <tr>
   <td valign="top" width="50%">
-    <a href="https://github.com/Chickenman67/youtube-frontpage-previewer">
+    <a href="https://github.com/Chickenman67/Rift-Capture">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="./assets/project-dark-1.svg">
-        <img src="./assets/project-light-1.svg" alt="youtube-frontpage-previewer" width="340" />
+        <img src="./assets/project-light-1.svg" alt="Rift-Capture" width="340" />
       </picture>
     </a>
   </td>
+  <td valign="top" width="50%">
+    <a href="https://github.com/Chickenman67/youtube-frontpage-previewer">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/project-dark-2.svg">
+        <img src="./assets/project-light-2.svg" alt="youtube-frontpage-previewer" width="340" />
+      </picture>
+    </a>
+  </td>
+</tr>
+<tr>
   <td valign="top" width="50%">
     <a href="https://github.com/Chickenman67/insights-capture-adblock">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/project-dark-2.svg">
-        <img src="./assets/project-light-2.svg" alt="insights-capture-adblock" width="340" />
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/project-dark-3.svg">
+        <img src="./assets/project-light-3.svg" alt="insights-capture-adblock" width="340" />
       </picture>
     </a>
   </td>
-</tr>
-<tr>
   <td valign="top" width="50%">
     <a href="https://github.com/Chickenman67/Paint">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/project-dark-3.svg">
-        <img src="./assets/project-light-3.svg" alt="Paint" width="340" />
-      </picture>
-    </a>
-  </td>
-  <td valign="top" width="50%">
-    <a href="https://github.com/Chickenman67/GodEngine">
-      <picture>
         <source media="(prefers-color-scheme: dark)" srcset="./assets/project-dark-4.svg">
-        <img src="./assets/project-light-4.svg" alt="GodEngine" width="340" />
+        <img src="./assets/project-light-4.svg" alt="Paint" width="340" />
       </picture>
     </a>
   </td>
 </tr>
 <tr>
   <td valign="top" width="50%">
-    <a href="https://github.com/Chickenman67/OperaGX-Spoofer">
+    <a href="https://github.com/Chickenman67/GodEngine">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="./assets/project-dark-5.svg">
-        <img src="./assets/project-light-5.svg" alt="OperaGX-Spoofer" width="340" />
+        <img src="./assets/project-light-5.svg" alt="GodEngine" width="340" />
       </picture>
     </a>
   </td>
   <td valign="top" width="50%">
-    <a href="https://github.com/Chickenman67/AutoSerach">
+    <a href="https://github.com/Chickenman67/OperaGX-Spoofer">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="./assets/project-dark-6.svg">
-        <img src="./assets/project-light-6.svg" alt="AutoSerach" width="340" />
+        <img src="./assets/project-light-6.svg" alt="OperaGX-Spoofer" width="340" />
       </picture>
     </a>
   </td>
